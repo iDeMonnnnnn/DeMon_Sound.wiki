@@ -1,6 +1,5 @@
 ## 示例代码
-
-[SoundFmodActivity](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/app/src/main/java/com/demon/changevoice/SoundFmodActivity.kt)
+完整的示例代码，请参见：[SoundFmodActivity.kt](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/app/src/main/java/com/demon/changevoice/SoundFmodActivity.kt)
 
 ### 1.七种音效类型
 

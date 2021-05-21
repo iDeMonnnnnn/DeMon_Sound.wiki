@@ -1,0 +1,1 @@
+![](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/SoundCoding/SoundCoding.png?raw=true)

@@ -1,5 +1,7 @@
 ### SoundTouch
 
+完整示例代码参考:[SoundTouchActivity.kt](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/app/src/main/java/com/demon/changevoice/SoundTouchActivity.kt)
+
 |方法|范围|说明|
 |--|--|--|
 |setPitchSemiTones(float pitch)|[-12,12]|=0为正常不变调；(0,12]清亮；[-12,0)低沉|

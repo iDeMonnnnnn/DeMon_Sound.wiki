@@ -11,8 +11,8 @@
    /**
      * 执行变声，耗时，需要在子线程中执行
      *
-     * @param path 音频文件陆宇
-     * @param savePath 变声后文件保存路径
+     * @param path 音频文件路径，WAV格式
+     * @param savePath 变声后文件保存路径，输出WAV格式
      */
     private fun process(path: String, savePath: String) {
         try {

@@ -2,7 +2,7 @@
 
 |方法|范围|说明|
 |--|--|--|
-|setPitchSemiTones(float pitch)|[-12,12]|=0为正常不变调；>0清亮；<0低沉|
+|setPitchSemiTones(float pitch)|[-12,12]|=0为正常不变调；(0,12]清亮；[-12,0)低沉|
 |setTempo(float tempo)|>0|=1正常不变速；(0,1)慢速；>1为快速|
 |setSpeed(float speed)|>0|=1正常不变速也不变调；(0,1)慢速低沉；>1快速清亮|
 

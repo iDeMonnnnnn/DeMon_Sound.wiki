@@ -1,1 +1,1 @@
-![](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/SoundCoding/SoundCoding.png?raw=true)
+![图裂了error](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/SoundCoding/SoundCoding.png?raw=true)

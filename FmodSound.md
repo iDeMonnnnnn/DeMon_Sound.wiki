@@ -1,4 +1,6 @@
-## 基于FMOD
+[FMOD官网](https://www.fmod.com/)  
+
+### 示例
 完整的示例代码，请参见：[SoundFmodActivity.kt](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/app/src/main/java/com/demon/changevoice/SoundFmodActivity.kt)
 
 ### 1.七种音效类型

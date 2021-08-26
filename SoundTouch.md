@@ -1,7 +1,6 @@
-## 基于SoundTouch
+## 基于SoundTouch(https://www.surina.net/soundtouch/)
 
-### [SoundTouch](https://www.surina.net/soundtouch/)
-#### 原库简介
+#### 简介
 >[SoundTouch](https://www.surina.net/soundtouch/) is an open-source audio processing library for changing the Tempo, Pitch and Playback Rates of audio streams or audio files. 
 >- Tempo (time stretch): Changes the sound to play at faster or slower tempo than originally without affecting the sound pitch.
 >- Pitch (key) : Changes the sound pitch or key while keeping the original tempo (speed).
@@ -13,6 +12,7 @@
 >- 音高（键）：在保持原始速度（速度）的同时改变音高或键。
 >- 播放速率：一起改变速度和音高，就像以不同的 RPM 速率播放黑胶唱片一样。
 
+#### 示例
 完整示例代码参考:[SoundTouchActivity.kt](https://github.com/iDeMonnnnnn/DeMon_Sound/blob/master/app/src/main/java/com/demon/changevoice/SoundTouchActivity.kt)
 
 |方法|范围|说明|
